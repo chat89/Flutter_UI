@@ -22,6 +22,4 @@ This is a complete, runnable Flutter project implementing a weather UI inspired 
 - `assets/images/` -> put exported Figma PNG/JPG files here. Then reference them from Dart using `Image.asset('assets/images/your.png')`.
 - To upload to GitHub, push the project root (the folder that contains pubspec.yaml) to your repository.
 
-## Notes about plagiarism
-- All Dart code here is original and written for this assignment.
-- Export your own images from Figma and add to `assets/images/` for final visuals.
+
